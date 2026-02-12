@@ -1,6 +1,6 @@
 aioamqp
 aiofiles==0.4.0
-aiomysql==0.0.20
+aiomysql==0.3.0
 pamqp==2.3.0
 pyinotify
 psutil
